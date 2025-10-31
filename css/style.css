@@ -1,0 +1,207 @@
+/* Import de police */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.contenir {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 30px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    background-color: #fff;
+}
+
+/* -------- Section Gauche -------- */
+.section-gauche {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    flex: 1;
+    min-width: 290px;
+    padding: 30px;
+}
+
+.photo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.photo_profil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #ecf0f1;
+    object-fit: cover;
+}
+
+.section-gauche p,
+.section-gauche li {
+    margin: 10px 0;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.section-gauche i {
+    margin-right: 8px;
+    color: #1abc9c;
+}
+
+.g_tire{
+    color: #333;
+    padding-bottom: 5px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    border: 2px solid #fff;
+    background: #fff;
+    width: 70%;
+    margin-left: 10px;
+    text-align: center;
+    justify-content: center;
+
+}
+.h_tire {
+    color: #333;
+    padding-bottom: 5px;
+    margin-top: 20px;
+    font-size: 20px;
+    margin-bottom: 10px;
+    border: 2px solid #fff;
+    background: #fff;
+    width: 55%;
+    margin-left: 40px;
+    text-align: center;
+    
+    
+}
+.section-gauche ul {
+
+    list-style-type: none;
+    padding-left: 0;
+}
+.pourcentage{
+    position: relative;
+    width: 100%;
+    height: 6px;
+    background: #ededed;
+    
+    display: block;
+    margin: 5px;
+
+}
+.pourcentage div {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: #1abc9c
+}
+/* -------- Section Droite -------- */
+.section-droite {
+    flex: 1;
+    min-width: 320px;
+    padding: 30px;
+}
+
+.section-droite h1 {
+    font-size: 36px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.section-droite h2 {
+    color: #1abc9c;
+    font-size: 22px;
+    margin: 20px 0 10px;
+}
+
+.section-droite p {
+    font-size: 16px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.t-title {
+    margin-top: 30px;
+    font-size: 20px;
+    color: #1abc9c;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.timeline {
+    margin-top: 20px;
+}
+
+.experience {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 20px;
+}
+
+.experience .circle {
+    width: 12px;
+    height: 12px;
+    background-color: #1abc9c;
+    border-radius: 50%;
+    position: absolute;
+    left: 0;
+    top: 5px;
+}
+
+.experience .line {
+    width: 2px;
+    background-color: #ccc;
+    position: absolute;
+    left: 5px;
+    top: 20px;
+    bottom: 0;
+}
+
+.experience-content {
+    padding-left: 10px;
+}
+
+.items h4 {
+    font-size: 17px;
+    color: #2c3e50;
+    margin-top: 10px;
+}
+
+.items p {
+    margin: 5px 0;
+    font-size: 15px;
+}
+
+/* -------- Responsive Design -------- */
+@media screen and (max-width: 768px) {
+    .contenir {
+        flex-direction: column;
+    }
+
+    .section-gauche,
+    .section-droite {
+        padding: 20px;
+    }
+
+    .section-droite h1 {
+        font-size: 28px;
+    }
+}
+#star{
+    font-size: 16px;
+    color: #fff
+}
+#yn{
+    color: #1abc9c;
+}
